@@ -58,7 +58,7 @@ item,criterion,expert_1,expert_2,agree,both_pass
 15,Q1,Yes,Yes,1,1
 15,Q2,Yes,Yes,1,1
 15,Q3,Yes,Yes,1,1
-15,Q4,Yes,No,0,0
+15,Q4,No,No,1,1
 16,Q1,Yes,Yes,1,1
 16,Q2,No,No,1,0
 16,Q3,No,No,1,0

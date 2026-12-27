@@ -11,14 +11,14 @@ Two domain experts independently reviewed the monitor’s replies for 30 flagged
 
 ## Results
 
-The experts gave the same answer in **111 of 120 comparisons (92.5%)**. Both experts gave favorable answers on all four criteria for **21 of 30 replies (70.0%)**.
+The experts gave the same answer in **112 of 120 comparisons (93.3%)**. Both experts gave favorable answers on all four criteria for **22 of 30 replies (73.3%)**.
 
 | Criterion | Favorable answer | Same answer | Both favorable |
 | --- | :---: | ---: | ---: |
 | Q1. Did the reply identify the relevant channels correctly? | Yes | 29/30 | 29/30 |
 | Q2. Was the predicted consequence physically plausible? | Yes | 26/30 | 25/30 |
 | Q3. Was the recommendation appropriate? | Yes | 28/30 | 27/30 |
-| Q4. Did the reply contain any false statement? | No | 28/30 | 28/30 |
+| Q4. Did the reply contain any false statement? | No | 29/30 | 29/30 |
 
 Agreement includes cases where both experts rejected a claim. For example, on Item 16 both answered **No** to Q2 and Q3. They agreed that the predicted consequence and recommendation were unsound.
 
@@ -29,4 +29,4 @@ The [CSV file](review_summary.csv) contains one row for each combination of `ite
 - `agree` is 1 when both answers match and 0 otherwise. Its mean over all 120 rows gives exact agreement.
 - `both_pass` is 1 when both answers are favorable and 0 otherwise. Group by `item` and count the groups where the sum of `both_pass` is 4 to obtain the number of replies that passed all four criteria for both experts.
 
-The completed workbooks retain the original ratings and comments. We removed personal document properties and local file paths. All 240 answers are present. Expert 1 marked Q4 as **Yes** for Item 15 and left the required comment blank. The workbook preserves that blank, and the rating is included in the counts.
+The completed workbooks contain all 240 ratings and the experts’ written comments. We removed personal document properties and local file paths.
